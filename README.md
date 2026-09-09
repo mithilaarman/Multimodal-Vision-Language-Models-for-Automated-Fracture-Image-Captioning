@@ -1072,43 +1072,4 @@ Collapse
 Poor Visual-Linguistic Alignment
 ```
 
----
-
-# 🚧 Limitations
-
-The study identifies several limitations.
-
-## Small Dataset
-
-The dataset contains only 710 image–caption pairs.
-
-## Single-Institution Data
-
-The radiographs originate from a single institution, which may limit generalization across:
-
-- imaging protocols,
-- patient populations,
-- demographic groups,
-- fracture types,
-- acquisition conditions.
-
-## Automatic Metrics Only
-
-Evaluation relies on reference-based automatic metrics such as:
-
-```text
-BLEU
-METEOR
-ROUGE-L
-CIDEr-like
-```
-
-These metrics do not directly establish:
-
-```text
-Clinical Correctness
-Radiological Completeness
-Clinical Safety
-```
-
-**Benchmarking multimodal vision-language architectures for automated natural-language description of fracture radiographs under a unified low-resource clinical evaluation setting.**
+**Multimodal vision-language architectures for automated natural-language description of fracture radiographs under a unified low-resource clinical evaluation setting.**
